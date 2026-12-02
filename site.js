@@ -1,0 +1,1 @@
+const button = document.querySelector('.copy'); if (button && navigator.clipboard && window.isSecureContext) { document.body.classList.add('js'); button.addEventListener('click', async () => { try { await navigator.clipboard.writeText(button.dataset.address); button.textContent = 'Endereço copiado'; } catch { button.textContent = 'Selecione o endereço para copiar'; } }); }
